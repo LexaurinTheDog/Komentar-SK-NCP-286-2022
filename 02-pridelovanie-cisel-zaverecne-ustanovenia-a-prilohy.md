@@ -392,7 +392,7 @@ Príloha nadväzuje na § 11 ods. 2, ktorý na ňu odkazuje, a na pojmy číslo 
 
 > Príloha č. 6 k vyhláške č. 286/2022 Z. z. Prevziať prílohu - Usporiadanie národnej signalizačnej siete SS7 a jej pripojenie k medzinárodnej signalizačnej sieti
 
-Príloha č. 6 obsahuje usporiadanie národnej signalizačnej siete SS7 a jej pripojenie k medzinárodnej signalizačnej sieti. Na portáli Slov-Lex je dostupná len ako samostatný súbor na prevzatie; komentár vychádza z väzieb na paragrafové znenie.
+Príloha č. 6 obsahuje usporiadanie národnej signalizačnej siete SS7 a jej pripojenie k medzinárodnej signalizačnej sieti. Textovú podobu na Slov-Lexe nemá (zverejnená je ako samostatný súbor), preto sa jej obsah vykladá cez § 12, § 20 a § 21.
 
 Na prílohu odkazuje § 12 ods. 3 (usporiadanie národnej siete a jej pripojenie k medzinárodnej sieti vrátane využitia sieťového indikátora NI) a § 12 ods. 6 (štruktúra kódu medzinárodného signalizačného bodu). Príloha teda zobrazuje trojúrovňové usporiadanie podľa § 12 ods. 1 a 2 – medzinárodnú sieť, prechodovú sieť a siete jednotlivých podnikov – a priradenie hodnôt sieťového indikátora (NI = 00 pre medzinárodnú sieť, NI = 11 pre prechodovú sieť, NI = 10 pre siete podnikov podľa § 12 ods. 5, 8 a 9). Zároveň zobrazuje štruktúru kódu medzinárodného signalizačného bodu v bitovom členení 3-8-3 (§ 12 ods. 7, § 20 ods. 1).
 
@@ -404,7 +404,7 @@ Príloha je technickou pomôckou pre podniky pri návrhu prepojenia signalizačn
 
 > Príloha č. 7 k vyhláške č. 286/2022 Z. z. Prevziať prílohu - Štruktúra medzinárodnej identity IMSI pre účastníka so subskripciou v mobilnej elektronickej komunikačnej sieti v Slovenskej republike
 
-Príloha č. 7 obsahuje štruktúru medzinárodnej identity IMSI pre účastníka so subskripciou v mobilnej elektronickej komunikačnej sieti v Slovenskej republike. Na portáli Slov-Lex je dostupná len ako samostatný súbor na prevzatie; komentár vychádza z väzieb na paragrafové znenie.
+Príloha č. 7 obsahuje štruktúru medzinárodnej identity IMSI pre účastníka so subskripciou v mobilnej elektronickej komunikačnej sieti v Slovenskej republike. Slov-Lex ju sprístupňuje iba ako prílohu na prevzatie; výklad sa preto opiera o § 13 a § 22.
 
 Príloha graficky vyjadruje pravidlá § 13 ods. 1 a 2: IMSI sa skladá z trojmiestneho mobilného kódu krajiny 231, dvojmiestneho kódu mobilnej siete (v Slovenskej republike vždy dvojmiestneho) a identifikačného čísla mobilného účastníka s najviac desiatimi číslicami; celková dĺžka je najviac 15 číslic. Odkazuje na ňu § 13 ods. 3.
 
@@ -416,7 +416,7 @@ S prílohou súvisí § 22, podľa ktorého sa kód mobilnej siete prideľuje v 
 
 > Príloha č. 8 k vyhláške č. 286/2022 Z. z. Prevziať prílohu - Štruktúra čísla medzinárodných telekomunikačných kariet vydaných v Slovenskej republike
 
-Príloha č. 8 obsahuje štruktúru čísla medzinárodných telekomunikačných kariet vydaných v Slovenskej republike. Na portáli Slov-Lex je dostupná len ako samostatný súbor na prevzatie; komentár vychádza z väzieb na paragrafové znenie.
+Príloha č. 8 obsahuje štruktúru čísla medzinárodných telekomunikačných kariet vydaných v Slovenskej republike. Ani táto príloha nie je na Slov-Lexe v textovej podobe a jej výklad preto vychádza z § 14 a § 23.
 
 Podľa § 14 ods. 2 a 5 príloha zobrazuje štruktúru základného čísla účtu karty a definuje Luhnovu kontrolnú číslicu. Základné číslo účtu má najviac 19 číslic a skladá sa z identifikačného čísla vydavateľa karty (89 421 XY – identifikátor odvetvia telekomunikácií 89, kód krajiny 421 a dvojmiestny identifikátor vydavateľa podľa § 14 ods. 3 a 6 a § 23), z čísla individuálneho účtu s premenlivou dĺžkou (§ 14 ods. 4) a z kontrolnej číslice.
 
@@ -428,7 +428,7 @@ Príloha má okrem zobrazovacej aj normatívnu funkciu – vyhláška v § 14 od
 
 > Príloha č. 9 k vyhláške č. 286/2022 Z. z. Prevziať prílohu - Všeobecná štruktúra sieťového smerovacieho čísla v združenej adrese s volaným číslom v národnom tvare
 
-Príloha č. 9 obsahuje všeobecnú štruktúru sieťového smerovacieho čísla v združenej adrese s volaným číslom v národnom tvare. Na portáli Slov-Lex je dostupná len ako samostatný súbor na prevzatie; komentár vychádza z väzieb na paragrafové znenie.
+Príloha č. 9 obsahuje všeobecnú štruktúru sieťového smerovacieho čísla v združenej adrese s volaným číslom v národnom tvare. Keďže ide o samostatný súbor na prevzatie bez textovej podoby, komentár ju vykladá podľa § 15 a § 24.
 
 Príloha nadväzuje na § 15 ods. 3, ktorý na ňu odkazuje, a graficky vyjadruje metódu združeného adresovania podľa § 15 ods. 2: sieťové smerovacie číslo sa pri prenositeľnosti čísel spája s volaným číslom v národnom tvare do jednej adresy. Prvky sieťového smerovacieho čísla upravuje § 24 ods. 1 – prístupový kód siete NAC (EE v hexadecimálnom tvare pre pevné siete, 99 v dekadickom tvare pre mobilné siete) a dvojmiestny identifikačný kód siete NIC z množiny 01 až 99. Za nimi nasleduje národné číslo volaného účastníka (§ 6 ods. 2 a 4).
 
